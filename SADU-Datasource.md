@@ -1,5 +1,9 @@
 # SADU Datasource
 
+Importing a database type:
+
+In order to create a datasource you will need a sql type. These types are provided by our database implementations. Make sure to import the one you need.
+
 The DataSourceCreator can be used to build HikariDataScource with a builder pattern.
 
 Choose the correct SqlType for your data source. The methods available in the configuration depend on the SqlType.
