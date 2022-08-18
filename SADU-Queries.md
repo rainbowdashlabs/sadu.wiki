@@ -116,6 +116,10 @@ To create a query class we will extend the `QueryFactory`.
 Now we can create functions which use the query builder.
 
 ```java
+// Our class will extend the QueryFactory.
+// This allows us to simply create preconfigured builder.
+public class MyQueries extends QueryFactory {
+
     /**
      * Create a new queries object.
      *
