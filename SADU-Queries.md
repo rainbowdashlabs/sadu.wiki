@@ -240,7 +240,7 @@ Here is a "small" overview about the paths you can take in the query builder.
 <details>
 <summary>Overview</summary>
 
-![QueryBuilder](https://user-images.githubusercontent.com/46890129/185365377-6a70ce5e-9144-48f5-91d2-bcf849c95722.png)
+![QueryBuilder](https://user-images.githubusercontent.com/46890129/185385103-700850d7-5c1b-4714-91ab-1baa20940884.png)
 
 </details>
 
