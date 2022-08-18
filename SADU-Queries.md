@@ -55,14 +55,15 @@ class MyQueries extends QueryFactory {
     public CompletableFuture<Optional<Result>> getResultNew(int id) {
         return builder(Result.class)
                 .query("SELECT result FROM results WHERE id = ?")
-                .paramsBuilder(stmt -> stmt.setInt(id))
+                .parameters(stmt -> stmt.setInt(id))
                 .readRow(rs -> new Result(rs.getString("result")))
                 .first();
     }
 }
 ```
 
-Beautiful isnt it? The query builder will enforce try with resources and additionally handle the exceptions for you.
+Beautiful isnt it? The query builder will enforce try with resources, set parameters in the order defined by you, 
+read the result set and additionally handle the exceptions for you. 
 
 # How does it work?
 The query builder guides you through different stages. These stages will allow you to only call methods which make 
