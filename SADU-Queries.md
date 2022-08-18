@@ -65,7 +65,7 @@ class MyQueries extends QueryFactoryHolder {
 Beautiful isnt it? The query builder will enforce try with resources and additionally handle the exceptions for you.
 
 # How does it work?
-The query builder guides you through different scopes. These scopes will allow you to only call methods which make 
+The query builder guides you through different stages. These stages will allow you to only call methods which make 
 sense in the current context. It is for exampe not possible to read a row without defining a query first.
 
 # Configuration
