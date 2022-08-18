@@ -200,7 +200,7 @@ public class MyQueries extends QueryFactory {
                 .query("UPDATE results SET result = ? WHERE id = ?")
                 // The param builder will set the parameters in the order you define them
                 .parameter(stmt -> stmt.setString(newValue).setInt(id))
-                // We say that we want to execute a deletion
+                // We say that we want to execute an update
                 .update()
                 // We execute the query asynchronously
                 .send()
@@ -221,7 +221,7 @@ public class MyQueries extends QueryFactory {
                 .query("INSERT INTO results(result) VALUES(?)")
                 // We set the first parameter. No need to define the index.
                 .parameter(stmt -> stmt.setString(result))
-                // We say that we want to execute a insert
+                // We say that we want to execute an insertion
                 .insert()
                 // We execute the query asynchronously and get the created key.
                 .key();
