@@ -162,7 +162,7 @@ public class MyQueries extends QueryFactory {
                 .emptyParams()
                 // We map our current row to a result.
                 .readRow(rs -> new Result(rs.getString("result")))
-                // We retrieve only the first result we get.
+                // We retrieve all results we get.
                 .all();
     }
 
