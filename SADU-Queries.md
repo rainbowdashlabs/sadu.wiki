@@ -312,7 +312,7 @@ If you want to read data you have to call `ResultStage#readRow(ThrowingFunction<
 Now you have to map the current row to a object of your choice. This has to be the class you provided on creation of the
 QueryBuilder.
 
-**Note: Do only map the current row. Don not modify the ResultSet by calling `ResultSet#next()` or something else.**
+**Note: Do only map the current row. Do not modify the ResultSet by calling `ResultSet#next()` or something else.**
 
 Calling these functions will return a [RetrievalStage](#RetrievalStage).
 
