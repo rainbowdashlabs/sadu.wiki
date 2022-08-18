@@ -1,3 +1,20 @@
+[![Sonatype Nexus (Releases)](https://img.shields.io/nexus/maven-releases/de.chojo/sadu?label=Release&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)][nexus_releases]
+
+[nexus_releases]: https://eldonexus.de/#browse/browse:maven-releases:de%2Fchojo%2Fsadu
+
+SADU has implementations to easily create datasources for different rdms. Import into your project to use it.
+
+```kts
+repositories {
+    maven("https://eldonexus.de/repository/maven-public")
+}
+
+dependencies {
+    implementation("de.chojo.sadu", "sadu-datasource", "<version>")
+}
+```
+
+
 # Picking a SQL Type
 
 In order to create a datasource you will need a [sql type](SADU-Sql-Types.md). These types are provided by our database 
