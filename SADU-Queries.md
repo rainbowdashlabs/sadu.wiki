@@ -47,7 +47,7 @@ class MyQueries {
 
 But using the query builder your code becomes this:
 ```java
-class MyQueries extends QueryFactoryHolder {
+class MyQueries extends QueryFactory {
     MyQueries(DataSource dataSource){
         this.dataSource = dataSource;
     }
