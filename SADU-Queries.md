@@ -140,7 +140,7 @@ public class MyQueries extends QueryFactory {
         return builder(Result.class)
                 // We define our query
                 .query("SELECT result FROM results WHERE id = ?")
-                // The param builder will set the parameters in the order you define them
+                // We set the first parameter. No need to define the index.
                 .parameter(stmt -> stmt.setInt(id))
                 // We map our current row to a result.
                 .readRow(rs -> new Result(rs.getString("result")))
@@ -162,7 +162,7 @@ public class MyQueries extends QueryFactory {
                 .emptyParams()
                 // We map our current row to a result.
                 .readRow(rs -> new Result(rs.getString("result")))
-                // We retrieve all results we get.
+                // We retrieve only the first result we get.
                 .all();
     }
 
@@ -177,7 +177,7 @@ public class MyQueries extends QueryFactory {
         return builder()
                 // We define our query
                 .query("DELETE FROM results WHERE id = ?")
-                // The param builder will set the parameters in the order you define them
+                // We set the first parameter. No need to define the index.
                 .parameter(stmt -> stmt.setInt(id))
                 // We say that we want to execute a deletion
                 .delete()
@@ -219,7 +219,7 @@ public class MyQueries extends QueryFactory {
         return builder()
                 // We define our query
                 .query("INSERT INTO results(result) VALUES(?)")
-                // The param builder will set the parameters in the order you define them
+                // We set the first parameter. No need to define the index.
                 .parameter(stmt -> stmt.setString(result))
                 // We say that we want to execute a insert
                 .insert()
