@@ -55,7 +55,7 @@ class MyQueries extends QueryFactory {
     public CompletableFuture<Optional<Result>> getResultNew(int id) {
         return builder(Result.class)
                 .query("SELECT result FROM results WHERE id = ?")
-                .parameters(stmt -> stmt.setInt(id))
+                .parameter(stmt -> stmt.setInt(id))
                 .readRow(rs -> new Result(rs.getString("result")))
                 .first();
     }
