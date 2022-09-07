@@ -17,7 +17,7 @@ dependencies {
 
 # Picking a SQL Type
 
-In order to create a datasource you will need a [sql type](SADU-Sql-Types.md). These types are provided by our database 
+In order to create a datasource you will need a [sql type](SADU-Sql-Types). These types are provided by our database 
 implementations. Make sure to import the one you need.
 
 Once you imported it you can use the type class which has the same name like your database.
