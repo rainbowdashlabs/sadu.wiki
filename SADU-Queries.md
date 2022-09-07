@@ -83,7 +83,7 @@ public class Main {
     public static void main(String[] args) {
         QueryBuilderConfig.setDefault(QueryBuilderConfig.builder()
             .withExceptionHandler(err -> {
-                logger.error("An error occured during a database request",err);
+                log.error("An error occured during a database request",err);
             })
             .withExecutor(Executors.newCachedThreadPool())
             .build());
