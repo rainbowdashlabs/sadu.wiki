@@ -38,7 +38,7 @@ Choose the correct SqlType for your data source. The methods available in the co
 class Main {
     public static void main(String[] args) {
         // Create a new datasource for a postgres database
-        HikariDataSource dataSource = DataSourceCreator.create(Postgres.postgres())
+        HikariDataSource dataSource = DataSourceCreator.create(PostgreSql.get())
                 // We configure the usual stuff.
                 .configure(config -> config.host("localhost")
                         .port(5432)
@@ -74,7 +74,7 @@ avoid issues caused by the relocation which might block loading of the driver cl
 ```java
 class Main {
     public static void main(String[] args) {
-        HikariDataSource dataSource = DataSourceCreator.create(Postgres.postgres())
+        HikariDataSource dataSource = DataSourceCreator.create(PostgreSql.get())
                 .configure(config -> config
                         ...
                         // provide the driver class.
