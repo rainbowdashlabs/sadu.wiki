@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    implementation("de.chojo.sadu", "sadu-postgres", "<version>")
+    implementation("de.chojo.sadu", "sadu-postgresql", "<version>")
     implementation("de.chojo.sadu", "sadu-mariadb", "<version>")
     implementation("de.chojo.sadu", "sadu-mysql", "<version>")
     implementation("de.chojo.sadu", "sadu-sqlite", "<version>")
