@@ -38,7 +38,7 @@ Adds support for MariaDB database
 implementation("de.chojo.sadu", "sadu-mariadb", "<version>")
 ```
 
-Type Class: `PostgreSql`
+Type Class: `MariaDb`
 
 # MySQL
 
