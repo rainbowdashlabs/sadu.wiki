@@ -113,6 +113,8 @@ this.
 # Creating a query class
 
 To create a query class we will extend the `QueryFactory`.
+As an alternative you can also call a `QueryFactory` instance directly.
+You can also initialise the `StaticQueryAdapter` and use the builder method from there.
 
 Now we can create functions which use the query builder.
 
