@@ -9,10 +9,6 @@ The patches are semi failsave. If one of the queries fails the upgrade will be a
 partially migrated state.
 
 ```kts
-repositories {
-    maven("https://eldonexus.de/repository/maven-public")
-}
-
 dependencies {
     implementation("de.chojo.sadu", "sadu-updater", "<version>")
 }
