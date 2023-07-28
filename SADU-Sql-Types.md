@@ -5,10 +5,6 @@
 SADU has implementations for four different sql types. Simply import the artifact you need into your project.
 
 ```kts
-repositories {
-    maven("https://eldonexus.de/repository/maven-public")
-}
-
 dependencies {
     implementation("de.chojo.sadu", "sadu-postgresql", "<version>")
     implementation("de.chojo.sadu", "sadu-mariadb", "<version>")
