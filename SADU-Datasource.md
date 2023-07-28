@@ -5,10 +5,6 @@
 SADU has implementations to easily create datasources for different rdms. Import into your project to use it.
 
 ```kts
-repositories {
-    maven("https://eldonexus.de/repository/maven-public")
-}
-
 dependencies {
     implementation("de.chojo.sadu", "sadu-datasource", "<version>")
 }
