@@ -6,10 +6,6 @@ SADU provides a query builder, which allows easy guidance through requesting dat
 project to use it.
 
 ```kts
-repositories {
-    maven("https://eldonexus.de/repository/maven-public")
-}
-
 dependencies {
     implementation("de.chojo.sadu", "sadu-queries", "<version>")
 }
