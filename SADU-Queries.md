@@ -24,13 +24,13 @@ class MyQueries {
         this.dataSource = dataSource;
     }
 
-    public CompletableFuture<Optional<Result>> getResultOld(int id) {
+    public CompletableFuture<Optional<MyResultClass>> getResultOld(int id) {
         return CompletableFuture.supplyAsync(() -> {
             try (Connection conn = source().getConnection(); PreparedStatement stmt = conn.prepareStatement("SELECT result FROM results WHERE id = ?")) {
                 stmt.setInt(id);
                 ResultSet rs = stmt.executeQuery();
                 if (rs.next()) {
-                    return Optional.of(new Result(rs.getString("result"));
+                    return Optional.of(new MyResultClass(rs.getString("result"));
                 }
             } catch (SQLException e) {
                 logger.error("Something went wrong", e);
@@ -48,11 +48,11 @@ class MyQueries extends QueryFactory {
         super(dataSource);
     }
 
-    public CompletableFuture<Optional<Result>> getResultNew(int id) {
-        return builder(Result.class)
+    public CompletableFuture<Optional<MyResultClass>> getResultNew(int id) {
+        return builder(MyResultClass.class)
                 .query("SELECT result FROM results WHERE id = ?")
                 .parameter(stmt -> stmt.setInt(id))
-                .readRow(rs -> new Result(rs.getString("result")))
+                .readRow(rs -> new MyResultClass(rs.getString("result")))
                 .first();
     }
 }
@@ -152,15 +152,15 @@ public class MyQueries extends QueryFactory {
      *
      * @return list of results
      */
-    public CompletableFuture<List<Result>> getResults() {
+    public CompletableFuture<List<MyResultClass>> getResults() {
         // We want to have a class of type Result.
-        return builder(Result.class)
+        return builder(MyResultClass.class)
                 // We define our query
                 .query("SELECT result FROM results")
                 // We skip the parameter assignment
                 .emptyParams()
                 // We map our current row to a result.
-                .readRow(rs -> new Result(rs.getString("result")))
+                .readRow(rs -> new MyResultClass(rs.getString("result")))
                 // We retrieve only the first result we get.
                 .all();
     }
