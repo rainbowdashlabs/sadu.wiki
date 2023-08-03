@@ -136,7 +136,8 @@ public class MyQueries extends QueryFactory {
      */
     public CompletableFuture<Optional<MyResultClass>> getResult(int id) {
         // We want to have a class of type MyResultClass.
-        // This can be any class like Integer, String or your own class, it specifies into what the result should be mapped
+        // This can be any class like Integer, String or your own class.
+        // It specifies into what the result should be mapped.
         return builder(MyResultClass.class)
                 // We define our query
                 .query("SELECT result FROM results WHERE id = ?")
@@ -156,7 +157,8 @@ public class MyQueries extends QueryFactory {
      */
     public CompletableFuture<List<MyResultClass>> getResults() {
         // We want to have a class of type MyResultClass.
-        // This can be any class like Integer, String or your own class, it specifies into what the result should be mapped
+        // This can be any class like Integer, String or your own class.
+        // It specifies into what the result should be mapped.
         return builder(MyResultClass.class)
                 // We define our query
                 .query("SELECT result FROM results")
