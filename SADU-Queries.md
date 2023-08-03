@@ -136,12 +136,14 @@ public class MyQueries extends QueryFactory {
      */
     public CompletableFuture<Optional<MyResultClass>> getResult(int id) {
         // We want to have a class of type MyResultClass.
+        // This can be any class like Integer, String or your own class, it specifies into what the result should be mapped
         return builder(MyResultClass.class)
                 // We define our query
                 .query("SELECT result FROM results WHERE id = ?")
                 // We set the first parameter. No need to define the index.
                 .parameter(stmt -> stmt.setInt(id))
                 // We map our current row to a MyResultClass.
+                // This is the class you defined earlier in the builder call
                 .readRow(rs -> new MyResultClass(rs.getString("result")))
                 // We retrieve only the first result we get.
                 .first();
@@ -154,12 +156,14 @@ public class MyQueries extends QueryFactory {
      */
     public CompletableFuture<List<MyResultClass>> getResults() {
         // We want to have a class of type MyResultClass.
+        // This can be any class like Integer, String or your own class, it specifies into what the result should be mapped
         return builder(MyResultClass.class)
                 // We define our query
                 .query("SELECT result FROM results")
                 // We skip the parameter assignment
                 .emptyParams()
                 // We map our current row to a MyResultClass.
+                // This is the class you defined earlier in the builder call
                 .readRow(rs -> new MyResultClass(rs.getString("result")))
                 // We retrieve only the first result we get.
                 .all();
