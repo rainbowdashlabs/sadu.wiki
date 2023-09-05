@@ -33,7 +33,7 @@ Create a structure like this in your resources. We will configure our updater to
 resources
 └── database                # The database directory holds all information
     ├── postgresql          # All script for postgresql are stored here
-    │   └── 1               # All scripts vor 1.x are contained in this directory
+    │   └── 1               # All scripts for 1.x are contained in this directory
     │       └── setup.sql   # The initial setup of the database 
     └── version             # The current database version. Currently 1.0
 ```
@@ -60,7 +60,7 @@ CREATE TABLE dev_schema.test
     id   SERIAL,
     name TEXT,
     age  INTEGER
-); -- Make sure to end your statement with a semikolon
+); -- Make sure to end your statement with a semicolon
 ```
 
 ## Executing the Updater
@@ -131,7 +131,7 @@ What happens now if we execute the updater on the database with version 1.0 we c
 At some point you probably want a fresh start and not deploy 20 patches everytime your setup your database again.
 
 Thats where the migration files comes in handy. Add a new version directory `/2/`. Add a `migrate.sql` script to 
-your old version. Add a `/2/setup.sql` script which represents the state of the database after a successfull migration. 
+your old version. Add a `/2/setup.sql` script which represents the state of the database after a successful migration. 
 
 ```
 resources
